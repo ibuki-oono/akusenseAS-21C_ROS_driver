@@ -2,6 +2,8 @@
 
 this is a Aku-Sense AS-21C ROS 2 driver
 
+![AkuSense LiDAR image](images.jpg)
+
 to use this driver
 
 - clone the repository
