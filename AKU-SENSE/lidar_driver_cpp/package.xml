@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>lidar_driver_cpp</name>
+  <version>0.0.0</version>
+  <description>C++ ROS 2 driver for the AKU-SENSE AS-21C LiDAR</description>
+  <maintainer email="ibuki_ono@todo.todo">ibuki_ono</maintainer>
+  <license>TODO: License declaration</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <depend>rclcpp</depend>
+  <depend>sensor_msgs</depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

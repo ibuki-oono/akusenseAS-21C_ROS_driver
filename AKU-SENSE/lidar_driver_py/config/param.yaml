@@ -1,6 +1,0 @@
-lidar_node:
-  ros__parameters:
-    lidar_ip: "192.168.137.82" # set your lidar IP address
-    lidar_port: 2112
-    angle_min_limit: -2.61666 # minimum angle limit for scan data
-    angle_max_limit: 2.61666 # maximum angle limit for scan data
